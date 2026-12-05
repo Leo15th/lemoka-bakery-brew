@@ -227,7 +227,7 @@ export const menuItems = [
         price: 75,
       },
     ],
-    imgUrl: "/menuPhotos/carmel-milk.webp",
+    imgUrl: "/menuPhotos/caramel-milk.webp",
     featured: false,
     description: "",
   },
@@ -306,7 +306,7 @@ export const menuItems = [
   {
     id: 19,
     name: "Thai-Style Iced Coffee",
-    category: "non-coffee",
+    category: "coffee",
     options: [
       {
         type: "ice",
@@ -320,7 +320,7 @@ export const menuItems = [
   {
     id: 20,
     name: "Peanut Butter Latte",
-    category: "non-coffee",
+    category: "coffee",
     options: [
       {
         type: "hot",
@@ -514,19 +514,6 @@ export const menuItems = [
   },
   {
     id: 34,
-    name: "Fresh Fruit Cream Cake",
-    category: "cake",
-    options: [
-      {
-        price: 149,
-      },
-    ],
-    imgUrl: "/menuPhotos/fresh-fruit-cream-cake.webp",
-    featured: false,
-    description: "",
-  },
-  {
-    id: 35,
     name: "Coconut Cream Cake",
     category: "cake",
     options: [
@@ -539,7 +526,7 @@ export const menuItems = [
     description: "",
   },
   {
-    id: 36,
+    id: 35,
     name: "Orange Cream Cake",
     category: "cake",
     options: [
@@ -552,7 +539,7 @@ export const menuItems = [
     description: "",
   },
   {
-    id: 37,
+    id: 36,
     name: "Cheesecake Tart",
     category: "cake",
     options: [
