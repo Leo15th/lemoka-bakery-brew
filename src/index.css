@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@theme{
+    --color-primary: rgb(254, 154, 0);
+    --color-secondary: rgb(53, 83, 57);
+}
