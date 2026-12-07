@@ -1,6 +1,8 @@
     import { useState } from "react"
     import { menuItems } from "../data/menuData"
+    import {Helmet} from "react-helmet-async"
     import ImgCard from "../components/ImgCard"
+    import OgImg from "../assets/og-img.png"
 
     export default function Menu(){
         const [selectedCategory, setSelectedCategory] = useState("all")
@@ -8,7 +10,17 @@
         const categories = ["all", ...new Set(menuItems.map((item)=>item.category))]
         return(
             <>
-                <section id="header" className="text-center space-y-2 py-10 px-10 max-w-7xl mx-auto">
+                <Helmet>
+                    <link rel="canonical" href="https://lemoka-bakery-brew.vercel.app/menu"/>
+                    <title>Menu | Lémoka Bakery & Brew</title>
+                    <meta name="description" content="Explore the delightful menu of Lémoka Bakery & Brew, featuring freshly baked pastries, rich espresso, creamy lattes, and more. Discover the flavors that make every visit special." />
+                    <meta property="og:title" content="Lémoka Bakery & Brew | Menu" />
+                    <meta property="og:description" content="Explore the delightful menu of Lémoka Bakery & Brew, featuring freshly baked pastries, rich espresso, creamy lattes, and more. Discover the flavors that make every visit special." />
+                    <meta property="og:image" content={OgImg} />
+                    <meta property="og:url" content="https://lemoka-bakery-brew.vercel.app/menu" />
+                    <meta property="og:type" content="website" />
+                </Helmet>
+                <section className="text-center space-y-2 py-10 px-10 max-w-7xl mx-auto">
                     <p className="font-mono text-primary font-bold tracking-wider text-lg lg:text-xl">LÉMOKA MENU</p>
                     <h1 className="font-serif text-primary text-shadow-2xs text-shadow-amber-800 text-2xl font-bold md:text-3xl">Crafted for Every Moment</h1>
                     <p className="text-base text-gray-700 font-medium text-center mx-auto block md:text-left md:text-lg">From rich espresso and creamy lattes to freshly baked pastries, explore the flavors that make every visit to Lémoka special.</p>
