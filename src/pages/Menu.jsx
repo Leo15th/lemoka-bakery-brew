@@ -15,7 +15,7 @@
                     <meta name="description" content="Explore the delightful menu of Lémoka Bakery & Brew, featuring freshly baked pastries, rich espresso, creamy lattes, and more. Discover the flavors that make every visit special." />
                     <meta property="og:title" content="Lémoka Bakery & Brew | Menu" />
                     <meta property="og:description" content="Explore the delightful menu of Lémoka Bakery & Brew, featuring freshly baked pastries, rich espresso, creamy lattes, and more. Discover the flavors that make every visit special." />
-                    <meta property="og:image" content="https://lemoka-bakery-brew.vercel.app/og-image.png" />
+                    <meta property="og:image" content="https://lemoka-bakery-brew.vercel.app/og-img.png" />
                     <meta property="og:url" content="https://lemoka-bakery-brew.vercel.app/menu" />
                     <meta property="og:type" content="website" />
                 </Helmet>
