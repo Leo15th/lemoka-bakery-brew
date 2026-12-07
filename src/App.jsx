@@ -1,6 +1,6 @@
 import { Routes, Route } from "react-router-dom"
 import Nav from "./components/layout/Nav"
-import Home from "./pages/Home"
+import Home from "../public/Home"
 import Menu from "./pages/Menu"
 import Footer from "./components/layout/Footer"
 export default function App(){
