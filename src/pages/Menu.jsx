@@ -13,11 +13,17 @@
                     <link rel="canonical" href="https://lemoka-bakery-brew.vercel.app/menu"/>
                     <title>Menu | Lémoka Bakery & Brew</title>
                     <meta name="description" content="Explore the delightful menu of Lémoka Bakery & Brew, featuring freshly baked pastries, rich espresso, creamy lattes, and more. Discover the flavors that make every visit special." />
-                    <meta property="og:title" content="Lémoka Bakery & Brew | Menu" />
-                    <meta property="og:description" content="Explore the delightful menu of Lémoka Bakery & Brew, featuring freshly baked pastries, rich espresso, creamy lattes, and more. Discover the flavors that make every visit special." />
-                    <meta property="og:image" content="https://lemoka-bakery-brew.vercel.app/og-img.png" />
+                    <meta property="og:title" content="Lémoka Bakery & Brew: cozy café & bakery near Kamala." />
+                    <meta property="og:description" content="Lémoka Bakery & Brew is a charming bakery located near Kamala Beach, offering a delightful selection of freshly baked goods and artisanal coffee." />
+                    <meta property="og:site_name" content="Lémoka Bakery & Brew" />
+                    <meta property="og:image" content="https://lemoka-bakery-brew.vercel.app/OG-Img.webp" />
                     <meta property="og:url" content="https://lemoka-bakery-brew.vercel.app/menu" />
                     <meta property="og:type" content="website" />
+                    <meta name="twitter:card" content="summary_large_image" />
+                    <meta name="twitter:title" content="Lémoka Bakery & Brew: cozy café & bakery near Kamala." />
+                    <meta name="twitter:description" content="Lémoka Bakery & Brew is a charming bakery located near Kamala Beach, offering a delightful selection of freshly baked goods and artisanal coffee." />
+                    <meta name="twitter:image" content="https://lemoka-bakery-brew.vercel.app/OG-Img.webp" />
+                    <meta name="twitter:image:alt" content="Lémoka Bakery & Brew café and bakery near Kamala Beach" />
                 </Helmet>
                 <section className="text-center space-y-2 py-10 px-10 max-w-7xl mx-auto">
                     <p className="font-mono text-primary font-bold tracking-wider text-lg lg:text-xl">LÉMOKA MENU</p>

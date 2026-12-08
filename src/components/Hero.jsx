@@ -1,4 +1,3 @@
-import heroImg from "../assets/hero-img.webp"
 import { Link } from "react-router-dom"
 export default function Hero(){
     return(
@@ -22,7 +21,7 @@ export default function Hero(){
             </div>
             {/* img div */}
             <div className="absolute inset-0 z-20">
-                <img src={heroImg} alt="" className="w-full h-full object-cover"/>
+                <img src="/hero-img.webp" alt="" className="w-full h-full object-cover" fetchPriority="high"/>
             </div>
         </section>
     )

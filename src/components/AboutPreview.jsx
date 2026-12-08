@@ -3,7 +3,7 @@ export default function AboutPreview(){
     return(
         <section className="px-8 py-10 bg-white grid grid-cols-1 gap-8 md:grid-cols-2 items-center max-w-7xl mx-auto">
             <div className="order-2 md:order-1 md:px-4">
-                <img src={lemokaImg} alt="Lémoka Interior Photo" className="w-full aspect-video object-cover object-top rounded-2xl" />
+                <img src={lemokaImg} alt="Lémoka Interior Photo" loading="lazy" className="w-full aspect-video object-cover object-top rounded-2xl" />
             </div>
             <div className="text-center md:text-left space-y-2 order-1 md:order-2 md:px-4">
                 <p className="font-mono text-primary font-bold tracking-wider text-lg lg:text-xl">ABOUT LÉMOKA</p>

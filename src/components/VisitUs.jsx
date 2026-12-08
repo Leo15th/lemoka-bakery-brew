@@ -10,7 +10,7 @@ export default function VisitUs(){
                 </div>
                 <div className="rounded-2xl p-8 text-center shadow-md space-y-4 shadow-amber-900">
                     <div>
-                        <img src={mapImg} alt="Lémoka location map" className="w-full rounded-2xl shadow-md"/>
+                        <img src={mapImg} alt="Lémoka location map" className="min-w-full min-h-full rounded-2xl shadow-md"/>
                     </div>
                     <div>
                     <h3 className="text-xl font-bold">Kamala Beach</h3>
