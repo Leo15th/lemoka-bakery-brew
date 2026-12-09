@@ -21,7 +21,7 @@ export default function Nav(){
                     {
                         navLinks.map((n)=>(
                             <li key={n.path} className="hover:text-secondary-hover transition-colors font-mono tracking-wider">
-                                <Link to={n.path}>{n.name}</Link>
+                                <Link to={n.path} onClick={()=>setIsOpen(false)}>{n.name}</Link>
                             </li>
                         ))
                     }
