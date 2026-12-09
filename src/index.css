@@ -1,5 +1,46 @@
 @import "tailwindcss";
 @theme{
-    --color-primary: rgb(254, 154, 0);
-    --color-secondary: rgb(53, 83, 57);
+    /* brand and btn colors */
+    --color-primary: #6B4535;
+    --color-primary-hover: #513326;
+    --color-secondary: #E8C9A8;
+    --color-secondary-hover: #D9B58F;
+    /* typo colors */
+    --color-title: #3D2B23;
+    --color-label: #A47A5C;
+    --color-description: #796C62;
+    --color-text: #51443B;
+    /* background colors */
+    --color-background: #FAF6F0;
+    --color-background-secondary: #F1E9DF;
+    /* font styles */
+    --font-heading: "Playfair Display", serif;
+    --font-body: "DM Sans", sans-serif;
+}
+.hero-title{
+    @apply text-2xl text-shadow-2xs text-secondary font-bold mb-6 lg:text-3xl font-heading
+}
+.hero-label{
+    @apply font-body text-secondary font-semibold tracking-wider text-lg lg:text-xl
+}
+.hero-description{
+    @apply text-base text-white/90 font-medium text-center mx-auto block md:text-center md:text-lg
+}
+.section-title{
+    @apply text-2xl text-shadow-2xs text-title font-bold mb-6 lg:text-3xl font-heading
+}
+.section-label{
+    @apply font-mono text-label font-semibold tracking-wider text-lg lg:text-xl
+}
+.section-description{
+    @apply text-base text-description font-medium text-center mx-auto block md:text-center md:text-lg
+}
+.button-primary{
+    @apply px-4 py-2 w-full transition-all duration-300 rounded-xl font-bold text-center shadow-lg bg-secondary text-primary hover:-translate-y-1 hover:bg-primary hover:text-secondary-hover text-base lg:text-lg capitalize font-heading tracking-wider
+}
+.button-secondary{
+    @apply px-4 py-2 w-full transition-all duration-300 rounded-xl font-bold text-center shadow-lg border border-secondary text-secondary text-shadow-2xs bg-primary/90 hover:bg-primary-hover hover:-translate-y-1 hover:text-secondary-hover text-base capitalize font-heading tracking-wider
+}
+p{
+    @apply font-body
 }
