@@ -10,11 +10,11 @@ export default function FeaturedMenu(){
                 <motion.h2 initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{duration: 0.6,delay: 0.2}} className="section-title">Made Fresh Every Day</motion.h2>
                 <motion.p initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{duration: 0.6,delay: 0.3}} className="section-description text-center">Freshly baked pastries and specialty coffee, crafted daily with care and quality ingredients.</motion.p>
             </div>
-            <div className="grid grid-cols-1 max-w-7xl mx-auto gap-7 md:grid-cols-2 lg:grid-cols-4 px-4 md:px-6">
-                {featuredItems.map((item, index)=>(
-                    <ImgCard key={item.id} item={item} index={index}/>
+            <motion.div initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}} transition={{duration: 0.6,delay: 0.3}} className="grid grid-cols-1 max-w-7xl mx-auto gap-7 md:grid-cols-2 lg:grid-cols-4 px-4 md:px-6">
+                {featuredItems.map((item)=>(
+                    <ImgCard key={item.id} item={item}/>
                 ))}
-            </div>
+            </motion.div>
         </section>
     )
 }

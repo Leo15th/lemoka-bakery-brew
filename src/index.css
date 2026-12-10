@@ -36,7 +36,7 @@
     @apply text-base text-description font-medium mx-auto block md:text-lg
 }
 .button-primary{
-    @apply px-4 py-2 w-full transition-all duration-300 rounded-xl font-bold text-center shadow-lg bg-secondary text-primary hover:-translate-y-1 hover:bg-primary hover:text-secondary-hover text-base lg:text-lg capitalize font-heading tracking-wider
+    @apply px-4 py-2 w-full transition-all duration-300 rounded-xl font-bold text-center shadow-lg bg-secondary text-primary hover:-translate-y-1 hover:bg-primary hover:text-secondary-hover hover:border hover:border-secondary text-base lg:text-lg capitalize font-heading tracking-wider
 }
 .button-secondary{
     @apply px-4 py-2 w-full transition-all duration-300 rounded-xl font-bold text-center shadow-lg border border-secondary text-secondary text-shadow-2xs bg-primary/90 hover:bg-primary-hover hover:-translate-y-1 hover:text-secondary-hover text-base capitalize font-heading tracking-wider

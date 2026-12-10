@@ -9,11 +9,11 @@ export default function Nav(){
             {/* logo */}
             <Link to="/" className="font-heading font-bold text-secondary text-3xl tracking-tight transition-all duration-300 hover:scale-110">Lémoka</Link>
             {/* hamburger icon */}
-            <div className="w-7 h-7 relative cursor-pointer md:hidden" onClick={()=>setIsOpen(!isOpen)}>
+            <button type="button" aria-label="Open Menu" aria-expanded={isOpen} className="w-7 h-7 relative cursor-pointer md:hidden"  onClick={()=>setIsOpen(!isOpen)}>
                 <span className={`w-7 h-0.5 bg-secondary absolute transition-all duration-300 ${isOpen ? "rotate-45 top-3":"rotate-0 top-1"}`}></span>
                 <span className={`w-7 h-0.5 top-3 bg-secondary absolute transition-all duration-300 ${isOpen ? "translate-x-full opacity-0 pointer-events-none":"translate-x-0 opacity-100 pointer-events-auto"}`}></span>
                 <span className={`w-7 h-0.5 bg-secondary absolute transition-all duration-300 ${isOpen ? "-rotate-45 top-3":"rotate-0 top-5"}`}></span>
-            </div>
+            </button>
 
             {/* for mobile menu */}
             <div className={`absolute top-full right-0  border-l border-b shadow-gray-600/40 shadow-lg border-gray-400/50 rounded-bl-2xl backdrop-brightness-100 bg-primary text-secondary backdrop-blur-2xl text-xl z-40 transition-all duration-300 md:hidden ${isOpen ? "translate-x-0 opacity-100 pointer-events-auto": "translate-x-full opacity-0 pointer-events-none"}`}>

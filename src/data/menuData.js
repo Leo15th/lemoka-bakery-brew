@@ -169,7 +169,7 @@ export const menuItems = [
   },
   {
     id: 11,
-    name: "Charmomile Tea",
+    name: "Chamomile Tea",
     category: "non-coffee",
     options: [
       {
@@ -177,7 +177,7 @@ export const menuItems = [
         price: 75,
       },
     ],
-    imgUrl: "/menuPhotos/charmomile-tea.webp",
+    imgUrl: "/menuPhotos/chamomile-tea.webp",
     featured: false,
     description: "",
   },
@@ -436,7 +436,7 @@ export const menuItems = [
   },
   {
     id: 28,
-    name: "Strawberry Short Cake",
+    name: "Strawberry Shortcake",
     category: "cake",
     options: [
       {
