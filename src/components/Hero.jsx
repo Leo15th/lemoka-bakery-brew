@@ -21,7 +21,7 @@ export default function Hero(){
             </div>
             {/* img div */}
             <div className="absolute inset-0 z-20">
-                <img src="/hero-img.webp" alt="" className="w-full h-full object-cover" fetchPriority="high"/>
+                <img src="/hero-img.webp" alt="Hero Image for Lémoka" className="w-full h-full object-cover" fetchPriority="high"/>
             </div>
         </section>
     )
