@@ -33,7 +33,7 @@
     @apply font-mono text-label font-semibold tracking-wider text-lg lg:text-xl
 }
 .section-description{
-    @apply text-base text-description font-medium text-center mx-auto block md:text-center md:text-lg
+    @apply text-base text-description font-medium mx-auto block md:text-lg
 }
 .button-primary{
     @apply px-4 py-2 w-full transition-all duration-300 rounded-xl font-bold text-center shadow-lg bg-secondary text-primary hover:-translate-y-1 hover:bg-primary hover:text-secondary-hover text-base lg:text-lg capitalize font-heading tracking-wider

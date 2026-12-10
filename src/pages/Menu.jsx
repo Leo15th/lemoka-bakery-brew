@@ -1,5 +1,6 @@
     import { useState } from "react"
     import { menuItems } from "../data/menuData"
+    import { motion } from "motion/react"
     import {Helmet} from "react-helmet-async"
     import ImgCard from "../components/ImgCard"
 
@@ -28,24 +29,29 @@
                     <meta name="twitter:image" content="https://lemoka-bakery-brew.vercel.app/OG-Img.webp" />
                     <meta name="twitter:image:alt" content="Lémoka Bakery & Brew café and bakery near Kamala Beach" />
                 </Helmet>
-                <section className="text-center space-y-2 py-10 px-8 max-w-7xl mx-auto bg-background-secondary">
-                    <p className="section-label">LÉMOKA MENU</p>
-                    <h1 className="section-title">Crafted for Every Moment</h1>
-                    <p className="section-description">From rich espresso and creamy lattes to freshly baked pastries, explore the flavors that make every visit to Lémoka special.</p>
-                </section>
-                <section id="main" className="max-w-7xl mx-auto py-10 px-8 bg-background">
-                    <div className="categories grid grid-cols-2 gap-3 mb-6 md:grid-cols-4">
-                        {categories.map((cat,index)=>(
-                            <button key={index} className={selectedCategory === cat ? "button-primary" : "button-secondary"} onClick={()=>setSelectedCategory(cat)}>{cat}</button>
-                            // <button key={index} className={`rounded-lg py-3 font-medium transition-colors cursor-pointer w-full capitalize ${selectedCategory === cat ? "bg-primary text-white" : "bg-amber-100 text-gray-700"}`} onClick={()=>setSelectedCategory(cat)}>{cat}</button>
-                        ))}
+                <section className="text-center space-y-2 py-10 px-8  bg-background-secondary">
+                    <div className="max-w-7xl mx-auto">
+                        <motion.p initial={{opacity:0, y: 20}} whileInView={{opacity:1, y: 0}} viewport={{once:true}} transition={{duration: 0.6,delay:0.2}} className="section-label">LÉMOKA MENU</motion.p>
+                        <motion.h1 initial={{opacity:0, y: 20}} whileInView={{opacity:1, y: 0}} viewport={{once:true}} transition={{duration: 0.6,delay:0.3}} className="section-title">Crafted for Every Moment</motion.h1>
+                        <motion.p initial={{opacity:0, y: 20}} whileInView={{opacity:1, y: 0}} viewport={{once:true}} transition={{duration: 0.6,delay:0.4}} className="section-description">From rich espresso and creamy lattes to freshly baked pastries, explore the flavors that make every visit to Lémoka special.</motion.p>
                     </div>
-                    <div className="menu-items grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
-                        {filteredItems.map((item)=>(
-                            <ImgCard key={item.id}
-                                item={item}
-                            />
-                        ))}
+                </section>
+                <section id="main" className="py-10 px-8 bg-background">
+                    <div className="max-w-7xl mx-auto">
+                        <motion.div initial={{opacity:0, y: 20}} whileInView={{opacity:1, y: 0}} viewport={{once:true}} transition={{duration: 0.6,delay:0.5}} className="categories grid grid-cols-2 gap-3 mb-6 md:grid-cols-4">
+                            {categories.map((cat,index)=>(
+                                <button key={index} className={selectedCategory === cat ? "button-primary" : "button-secondary"} onClick={()=>setSelectedCategory(cat)}>{cat}</button>
+                                // <button key={index} className={`rounded-lg py-3 font-medium transition-colors cursor-pointer w-full capitalize ${selectedCategory === cat ? "bg-primary text-white" : "bg-amber-100 text-gray-700"}`} onClick={()=>setSelectedCategory(cat)}>{cat}</button>
+                            ))}
+                        </motion.div>
+                        <div className="menu-items grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                            {filteredItems.map((item,index)=>(
+                                <ImgCard key={item.id}
+                                    item={item}
+                                    index={index}
+                                />
+                            ))}
+                        </div>
                     </div>
                 </section>
             </>

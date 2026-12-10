@@ -12,7 +12,7 @@ export default function Footer(){
                     <p className="hero-description">Freshly baked pastries and specialty coffee.</p>
                 </div>
                 {/* divider */}
-                <div className="h-px bg-secondary w-4/5 mx-auto mb-6"></div>
+                <div className="h-px bg-secondary w-4/5 mx-auto my-6"></div>
                 {/* header end */}
                 <div className="mainContainer grid grid-cols-1 text-center mb-6 md:grid-cols-2 items-center">
                     <div className="px-4 py-2">
