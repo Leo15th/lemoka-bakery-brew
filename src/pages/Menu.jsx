@@ -43,7 +43,7 @@
                                 <button key={index} className={selectedCategory === cat ? "cursor-pointer button-primary" : "cursor-pointer button-secondary"} onClick={()=>setSelectedCategory(cat)}>{cat}</button>
                             ))}
                         </motion.div>
-                        <div className="menu-items grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                        <div className="menu-items grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8 max-w-7xl mx-auto">
                             {filteredItems.map((item)=>(
                                 <ImgCard key={item.id}
                                     item={item}
