@@ -35,7 +35,7 @@ Built with React, Vite, and Tailwind CSS, this project focuses on performance, r
 - Tailwind CSS
 - React Router
 - React Helmet Async
-- Motion
+- Framer Motion Animation
 - Vercel
 
 ## Project Highlights
